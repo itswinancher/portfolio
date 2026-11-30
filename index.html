@@ -1641,6 +1641,7 @@ body.dlg-open { overflow: hidden; }
 .acces-lab td:first-child, .acces-lab td:nth-child(2) { white-space: nowrap; }
 .acces-lab code { white-space: normal; word-break: break-word; font-size: .82rem; }
 .acces-lab td:nth-child(2) code, .acces-lab td:nth-child(4) code, .acces-lab td:nth-child(5) code { white-space: nowrap; }
+.lab-url { display: block; color: var(--muted); font-size: .76rem; margin-top: .15rem; word-break: break-all; }
 .vid__cap-dur { color: var(--muted); font-weight: 400; margin-left: .35rem; }
 .vid__dur { background: rgba(0,0,0,.6); padding: .08rem .45rem; border-radius: 6px; font-weight: 700; }
     </style>
@@ -1943,35 +1944,7 @@ body.dlg-open { overflow: hidden; }
             </article>
           </div>
 
-          <h3 class="section-subtitle reveal">Mon laboratoire de TP — Plot 1</h3>
-          <p class="reveal">
-            Toute l’infrastructure tourne en machines virtuelles sur Proxmox VE,
-            dans le domaine <code>ngrange.local</code> (LAN 192.168.21.0/24).
-            Chaque service fait l’objet d’une procédure détaillée.
-          </p>
-          <div class="reveal" style="margin-bottom:1rem"><ul class="chips"><li class="chip"><img src="assets/logos/proxmox.png" alt="" loading="lazy">Proxmox</li><li class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg>Windows Server</li><li class="chip"><img src="https://cdn.simpleicons.org/debian" alt="" loading="lazy">Debian</li><li class="chip"><img src="https://cdn.simpleicons.org/ubuntu" alt="" loading="lazy">Ubuntu</li><li class="chip"><img src="https://cdn.simpleicons.org/pfsense" alt="" loading="lazy">pfSense</li></ul></div>
-          <div class="table-wrap reveal">
-            <table class="tcs-table">
-              <thead><tr><th>Machine</th><th>Rôle</th><th>Adresse</th></tr></thead>
-              <tbody>
-                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>SRV-AD1EX</strong></span></td><td>Active Directory, DNS, Exchange</td><td><code>192.168.21.1</code></td></tr>
-                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>SRV-AD2</strong></span></td><td>Active Directory, DNS (secours)</td><td><code>192.168.21.2</code></td></tr>
-                <tr><td><span class="machine"><img src="assets/logos/glpi.png" alt="" loading="lazy"><strong>SRV-GLPI</strong></span></td><td>Parc &amp; assistance (GLPI)</td><td><code>192.168.21.3</code></td></tr>
-                <tr><td><span class="machine"><img src="assets/logos/zabbix.png" alt="" loading="lazy"><strong>SRV-ZABBIX</strong></span></td><td>Supervision (Zabbix)</td><td><code>192.168.21.4</code></td></tr>
-                <tr><td><span class="machine"><img src="assets/logos/artica.svg" alt="" loading="lazy"><strong>SRV-ARTICA</strong></span></td><td>Proxy filtrant (Artica)</td><td><code>192.168.21.5</code></td></tr>
-                <tr><td><span class="machine"><img src="assets/logos/xivo.png" alt="" loading="lazy"><strong>SRV-XIVO</strong></span></td><td>Téléphonie IP (XiVO)</td><td><code>192.168.21.6</code></td></tr>
-                <tr><td><span class="machine"><img src="https://cdn.simpleicons.org/ubiquiti" alt="" loading="lazy"><strong>SRV-UNIFI</strong></span></td><td>Contrôleur Wi-Fi (UniFi)</td><td><code>192.168.21.7</code></td></tr>
-                <tr><td><span class="machine"><img src="assets/logos/fog.png" alt="" loading="lazy"><strong>SRV-FOG</strong></span></td><td>Déploiement d’images (FOG)</td><td><code>192.168.21.8</code></td></tr>
-                <tr><td><span class="machine"><img src="https://cdn.simpleicons.org/kalilinux" alt="" loading="lazy"><strong>VM-KALI</strong></span></td><td>Audit en lab (Kali Linux)</td><td><code>192.168.21.9</code></td></tr>
-                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>PC-CLIENT</strong></span></td><td>Poste client Windows</td><td><code>192.168.21.10</code></td></tr>
-                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>SRV-HYPERV</strong></span></td><td>Hyper-V (virtualisation imbriquée)</td><td><code>192.168.21.21</code></td></tr>
-                <tr><td><span class="machine"><img src="https://cdn.simpleicons.org/pfsense" alt="" loading="lazy"><strong>pfSense</strong></span></td><td>Pare-feu, passerelle du LAN</td><td><code>192.168.21.254</code></td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="hero__actions reveal">
-            <a class="btn btn--primary" href="#projet-ecole"><i data-lucide="book-open" style="width:18px;height:18px;vertical-align:-3px;margin-right:6px"></i>Voir les procédures</a>
-          </div>
+          <p class="reveal">Mon laboratoire de TP (Plot 1, 12 machines sur Proxmox) et ses accès sont détaillés dans <a href="#projet-ecole">Projets › École</a>.</p>
 
           <h3 class="section-subtitle reveal">Parcours scolaire</h3>
           <div class="timeline">
@@ -2384,29 +2357,35 @@ body.dlg-open { overflow: hidden; }
             </ul>
           </article>
 
-          <h3 class="section-subtitle reveal">Accès du lab Plot 1</h3>
-          <p class="reveal">Adresses, identifiants et mots de passe des machines du laboratoire (domaine <code>ngrange.local</code>, réseau 192.168.21.0/24, passerelle 192.168.21.254, DNS 192.168.21.1 et .2). Ce sont des comptes de TP, propres au lab de formation.</p>
+          <h3 class="section-subtitle reveal">Mon laboratoire de TP : accès du Plot 1</h3>
+          <p class="reveal">
+            Toute l’infrastructure tourne en machines virtuelles sur Proxmox VE,
+            dans le domaine <code>ngrange.local</code> (LAN 192.168.21.0/24).
+            Chaque service fait l’objet d’une procédure détaillée.
+          </p>
+          <div class="reveal" style="margin-bottom:1rem"><ul class="chips"><li class="chip"><img src="assets/logos/proxmox.png" alt="" loading="lazy">Proxmox</li><li class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg>Windows Server</li><li class="chip"><img src="https://cdn.simpleicons.org/debian" alt="" loading="lazy">Debian</li><li class="chip"><img src="https://cdn.simpleicons.org/ubuntu" alt="" loading="lazy">Ubuntu</li><li class="chip"><img src="https://cdn.simpleicons.org/pfsense" alt="" loading="lazy">pfSense</li></ul></div>
           <div class="table-wrap reveal">
             <table class="tcs-table acces-lab">
-              <thead><tr><th>Machine</th><th>IP</th><th>Accès</th><th>Identifiant</th><th>Mot de passe</th></tr></thead>
+              <thead><tr><th>Machine</th><th>Rôle</th><th>Adresse</th><th>Identifiant</th><th>Mot de passe</th></tr></thead>
               <tbody>
-                <tr><td><strong>SRV-AD1EX</strong></td><td><code>192.168.21.1</code></td><td>AD, DNS, Exchange : <code>https://192.168.21.1/ecp</code> · <code>/owa</code></td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><strong>SRV-AD2</strong></td><td><code>192.168.21.2</code></td><td>AD, DNS (session Windows)</td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><strong>SRV-GLPI</strong></td><td><code>192.168.21.3</code></td><td>Web <code>http://192.168.21.3/</code> · SSH</td><td><code>glpi (web) · sio2 (SSH)</code></td><td><code>glpi (web) · Azerty13. (SSH)</code></td></tr>
-                <tr><td><strong>SRV-ZABBIX</strong></td><td><code>192.168.21.4</code></td><td>Web <code>http://192.168.21.4/zabbix/</code> · SSH</td><td><code>Admin (web) · sio2 (SSH)</code></td><td><code>zabbix (web) · Azerty13. (SSH)</code></td></tr>
-                <tr><td><strong>SRV-ARTICA</strong></td><td><code>192.168.21.5</code></td><td>Console <code>https://192.168.21.5:9000</code> · proxy <code>:3128</code></td><td><code>sio2</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><strong>SRV-XIVO</strong></td><td><code>192.168.21.6</code></td><td>Web <code>https://192.168.21.6/</code> · SSH</td><td><code>admin (web) · root (SSH)</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><strong>SRV-UNIFI</strong></td><td><code>192.168.21.7</code></td><td>Web <code>https://192.168.21.7:11443</code> · SSH</td><td><code>admin (web) · sio2 (SSH)</code></td><td><code>Azerty13....</code></td></tr>
-                <tr><td><strong>SRV-FOG</strong></td><td><code>192.168.21.8</code></td><td>Web <code>http://192.168.21.8/fog/management/</code> · SSH</td><td><code>fog (web) · sio2 (SSH)</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><strong>VM-KALI</strong></td><td><code>192.168.21.9</code></td><td>Session Kali</td><td><code>sio</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><strong>PC-CLIENT</strong></td><td><code>192.168.21.10</code></td><td>Session Windows (domaine)</td><td><code>sio2</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><strong>SRV-HYPERV</strong></td><td><code>192.168.21.21</code></td><td>Hyper-V (VM imbriquée)</td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><strong>pfSense</strong></td><td><code>192.168.21.254</code></td><td>Web <code>https://192.168.21.254</code> · console</td><td><code>admin</code></td><td><code>pfsense (par défaut)</code></td></tr>
-                <tr><td><strong>Proxmox VE</strong></td><td><code>100.101.0.13</code></td><td>Web <code>https://100.101.0.13:8006</code></td><td><code>root@pam · SIO1@pve / SIO2@pve</code></td><td><code>fourni par l'école</code></td></tr>
-                <tr><td><strong>Switch PLANET</strong></td><td><code>192.168.0.100 (usine)</code></td><td>Web, puis IP d'administration du VLAN 21</td><td><code>admin</code></td><td><code>admin (usine, à changer)</code></td></tr>
+                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>SRV-AD1EX</strong></span></td><td>Active Directory, DNS, Exchange</td><td><code>192.168.21.1</code><br><small class="lab-url">https://192.168.21.1/ecp · /owa</small></td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>SRV-AD2</strong></span></td><td>Active Directory, DNS (secours)</td><td><code>192.168.21.2</code></td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><img src="assets/logos/glpi.png" alt="" loading="lazy"><strong>SRV-GLPI</strong></span></td><td>Parc &amp; assistance (GLPI)</td><td><code>192.168.21.3</code><br><small class="lab-url">http://192.168.21.3/</small></td><td><code>glpi (web) · sio2 (SSH)</code></td><td><code>glpi (web) · Azerty13. (SSH)</code></td></tr>
+                <tr><td><span class="machine"><img src="assets/logos/zabbix.png" alt="" loading="lazy"><strong>SRV-ZABBIX</strong></span></td><td>Supervision (Zabbix)</td><td><code>192.168.21.4</code><br><small class="lab-url">http://192.168.21.4/zabbix/</small></td><td><code>Admin (web) · sio2 (SSH)</code></td><td><code>zabbix (web) · Azerty13. (SSH)</code></td></tr>
+                <tr><td><span class="machine"><img src="assets/logos/artica.svg" alt="" loading="lazy"><strong>SRV-ARTICA</strong></span></td><td>Proxy filtrant (Artica)</td><td><code>192.168.21.5</code><br><small class="lab-url">https://192.168.21.5:9000 · proxy :3128</small></td><td><code>sio2</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><img src="assets/logos/xivo.png" alt="" loading="lazy"><strong>SRV-XIVO</strong></span></td><td>Téléphonie IP (XiVO)</td><td><code>192.168.21.6</code><br><small class="lab-url">https://192.168.21.6/</small></td><td><code>admin (web) · root (SSH)</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><img src="https://cdn.simpleicons.org/ubiquiti" alt="" loading="lazy"><strong>SRV-UNIFI</strong></span></td><td>Contrôleur Wi-Fi (UniFi)</td><td><code>192.168.21.7</code><br><small class="lab-url">https://192.168.21.7:11443</small></td><td><code>admin (web) · sio2 (SSH)</code></td><td><code>Azerty13....</code></td></tr>
+                <tr><td><span class="machine"><img src="assets/logos/fog.png" alt="" loading="lazy"><strong>SRV-FOG</strong></span></td><td>Déploiement d’images (FOG)</td><td><code>192.168.21.8</code><br><small class="lab-url">http://192.168.21.8/fog/management/</small></td><td><code>fog (web) · sio2 (SSH)</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><img src="https://cdn.simpleicons.org/kalilinux" alt="" loading="lazy"><strong>VM-KALI</strong></span></td><td>Audit en lab (Kali Linux)</td><td><code>192.168.21.9</code></td><td><code>sio</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>PC-CLIENT</strong></span></td><td>Poste client Windows</td><td><code>192.168.21.10</code></td><td><code>sio2</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>SRV-HYPERV</strong></span></td><td>Hyper-V (virtualisation imbriquée)</td><td><code>192.168.21.21</code></td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><img src="https://cdn.simpleicons.org/pfsense" alt="" loading="lazy"><strong>pfSense</strong></span></td><td>Pare-feu, passerelle du LAN</td><td><code>192.168.21.254</code><br><small class="lab-url">https://192.168.21.254</small></td><td><code>admin</code></td><td><code>pfsense (par défaut)</code></td></tr>
+                <tr><td><span class="machine"><img src="assets/logos/proxmox.png" alt="" loading="lazy"><strong>Proxmox VE</strong></span></td><td>Hyperviseur</td><td><code>100.101.0.13</code><br><small class="lab-url">https://100.101.0.13:8006</small></td><td><code>root@pam · SIO1@pve / SIO2@pve</code></td><td><code>fourni par l'école</code></td></tr>
+                <tr><td><span class="machine"><img src="assets/logos/planet.png" alt="" loading="lazy" onerror="this.remove()"><strong>Switch PLANET</strong></span></td><td>Switch du VLAN 21</td><td><code>192.168.0.100</code><br><small class="lab-url">adresse d'usine, puis IP d'administration</small></td><td><code>admin</code></td><td><code>admin (usine, à changer)</code></td></tr>
               </tbody>
             </table>
           </div>
+
         </div>
       </section>
 
