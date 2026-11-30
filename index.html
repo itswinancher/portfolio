@@ -1637,6 +1637,10 @@ body.dlg-open { overflow: hidden; }
 .vid__title { margin: 0 0 .3rem; color: #fff; font-weight: 800; font-size: clamp(1rem, 2.4vw, 1.45rem); line-height: 1.15; text-shadow: 0 2px 10px rgba(0,0,0,.55); }
 .vid__sub { display: flex; gap: .6rem; align-items: center; font-size: clamp(.75rem, 1.5vw, .92rem); color: #e6e9ef; }
 .project__media figure:has(.vid) figcaption { color: var(--ink); font-weight: 600; font-size: .95rem; margin-top: .6rem; }
+.acces-lab td, .acces-lab th { font-size: .86rem; padding: .55rem .7rem; vertical-align: top; }
+.acces-lab td:first-child, .acces-lab td:nth-child(2) { white-space: nowrap; }
+.acces-lab code { white-space: normal; word-break: break-word; font-size: .82rem; }
+.acces-lab td:nth-child(2) code, .acces-lab td:nth-child(4) code, .acces-lab td:nth-child(5) code { white-space: nowrap; }
 .vid__cap-dur { color: var(--muted); font-weight: 400; margin-left: .35rem; }
 .vid__dur { background: rgba(0,0,0,.6); padding: .08rem .45rem; border-radius: 6px; font-weight: 700; }
     </style>
@@ -2379,6 +2383,30 @@ body.dlg-open { overflow: hidden; }
               <li>Alerte Zabbix en cas d'échec de sauvegarde, procédure de reprise documentée</li>
             </ul>
           </article>
+
+          <h3 class="section-subtitle reveal">Accès du lab Plot 1</h3>
+          <p class="reveal">Adresses, identifiants et mots de passe des machines du laboratoire (domaine <code>ngrange.local</code>, réseau 192.168.21.0/24, passerelle 192.168.21.254, DNS 192.168.21.1 et .2). Ce sont des comptes de TP, propres au lab de formation.</p>
+          <div class="table-wrap reveal">
+            <table class="tcs-table acces-lab">
+              <thead><tr><th>Machine</th><th>IP</th><th>Accès</th><th>Identifiant</th><th>Mot de passe</th></tr></thead>
+              <tbody>
+                <tr><td><strong>SRV-AD1EX</strong></td><td><code>192.168.21.1</code></td><td>AD, DNS, Exchange : <code>https://192.168.21.1/ecp</code> · <code>/owa</code></td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><strong>SRV-AD2</strong></td><td><code>192.168.21.2</code></td><td>AD, DNS (session Windows)</td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><strong>SRV-GLPI</strong></td><td><code>192.168.21.3</code></td><td>Web <code>http://192.168.21.3/</code> · SSH</td><td><code>glpi (web) · sio2 (SSH)</code></td><td><code>glpi (web) · Azerty13. (SSH)</code></td></tr>
+                <tr><td><strong>SRV-ZABBIX</strong></td><td><code>192.168.21.4</code></td><td>Web <code>http://192.168.21.4/zabbix/</code> · SSH</td><td><code>Admin (web) · sio2 (SSH)</code></td><td><code>zabbix (web) · Azerty13. (SSH)</code></td></tr>
+                <tr><td><strong>SRV-ARTICA</strong></td><td><code>192.168.21.5</code></td><td>Console <code>https://192.168.21.5:9000</code> · proxy <code>:3128</code></td><td><code>sio2</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><strong>SRV-XIVO</strong></td><td><code>192.168.21.6</code></td><td>Web <code>https://192.168.21.6/</code> · SSH</td><td><code>admin (web) · root (SSH)</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><strong>SRV-UNIFI</strong></td><td><code>192.168.21.7</code></td><td>Web <code>https://192.168.21.7:11443</code> · SSH</td><td><code>admin (web) · sio2 (SSH)</code></td><td><code>Azerty13....</code></td></tr>
+                <tr><td><strong>SRV-FOG</strong></td><td><code>192.168.21.8</code></td><td>Web <code>http://192.168.21.8/fog/management/</code> · SSH</td><td><code>fog (web) · sio2 (SSH)</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><strong>VM-KALI</strong></td><td><code>192.168.21.9</code></td><td>Session Kali</td><td><code>sio</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><strong>PC-CLIENT</strong></td><td><code>192.168.21.10</code></td><td>Session Windows (domaine)</td><td><code>sio2</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><strong>SRV-HYPERV</strong></td><td><code>192.168.21.21</code></td><td>Hyper-V (VM imbriquée)</td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><strong>pfSense</strong></td><td><code>192.168.21.254</code></td><td>Web <code>https://192.168.21.254</code> · console</td><td><code>admin</code></td><td><code>pfsense (par défaut)</code></td></tr>
+                <tr><td><strong>Proxmox VE</strong></td><td><code>100.101.0.13</code></td><td>Web <code>https://100.101.0.13:8006</code></td><td><code>root@pam · SIO1@pve / SIO2@pve</code></td><td><code>fourni par l'école</code></td></tr>
+                <tr><td><strong>Switch PLANET</strong></td><td><code>192.168.0.100 (usine)</code></td><td>Web, puis IP d'administration du VLAN 21</td><td><code>admin</code></td><td><code>admin (usine, à changer)</code></td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
