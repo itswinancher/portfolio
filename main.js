@@ -24,68 +24,72 @@ function setupMobileMenu() {
     else open();
   });
 
-  // Fermer le menu mobile lors du clic sur un lien ou sur le logo
-  document.addEventListener("click", (event) => {
-    const target = event.target;
-    const isLink = target.closest("a");
-    const isMobileMenuOpen = mobileMenu.getAttribute("data-open") === "true";
-    
-    if (isLink && isLink.hash) {
-      // Optionnel: mise à jour immédiate de l'état actif lors du clic
-      const links = document.querySelectorAll(".nav__link");
-      links.forEach(l => {
-        if (l.getAttribute("href") === isLink.hash) l.setAttribute("aria-current", "page");
-        else l.removeAttribute("aria-current");
-      });
-    }
-
-    if (isMobileMenuOpen && isLink) {
-      close();
-    }
-  });
-
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape") close();
   });
 }
 
-function setupActiveNav() {
-  const links = Array.from(document.querySelectorAll(".nav__link"));
-  if (links.length === 0) return;
-
-  const sections = links
-    .map((a) => document.querySelector(a.getAttribute("href")))
-    .filter((n) => n instanceof HTMLElement);
-
-  const setCurrent = (id) => {
-    for (const link of links) {
-      const isCurrent = link.getAttribute("href") === `#${id}`;
-      if (isCurrent) link.setAttribute("aria-current", "page");
-      else link.removeAttribute("aria-current");
-    }
-  };
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      const visible = entries
-        .filter((e) => e.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-
-      if (visible) {
-        setCurrent(visible.target.id);
-      }
-    },
-    { rootMargin: "-10% 0px -80% 0px", threshold: [0, 0.1] },
+function setupPageRouter() {
+  const sections = Array.from(document.querySelectorAll("main > section[id]"));
+  const navLinks = Array.from(
+    document.querySelectorAll(".nav__link, .mobile-menu__link, .brand")
   );
 
-  for (const section of sections) observer.observe(section);
+  const aliases = {
+    "a-propos": "accueil",
+    contact: "accueil",
+    "projet-scolaire": "projet",
+    "projet-entreprise": "entreprise",
+  };
+
+  const setActive = (activeId) => {
+    sections.forEach((sec) => {
+      sec.classList.toggle("page-active", sec.id === activeId);
+    });
+
+    navLinks.forEach((link) => {
+      const linkHash = link.getAttribute("href");
+      if (linkHash === `#${activeId}`) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+
+    document.body.dataset.page = activeId;
+    window.scrollTo(0, 0);
+  };
+
+  const navigateTo = (targetId) => {
+    let activeId = String(targetId || "").replace("#", "");
+    if (aliases[activeId]) activeId = aliases[activeId];
+    if (!document.getElementById(activeId)) activeId = "accueil";
+    setActive(activeId);
+
+    const mobileMenu = document.querySelector("[data-mobile-menu]");
+    const menuToggle = document.querySelector("[data-menu-toggle]");
+    if (mobileMenu) mobileMenu.setAttribute("data-open", "false");
+    if (menuToggle) menuToggle.setAttribute("aria-expanded", "false");
+  };
+
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest("a[href^='#']");
+    if (!link) return;
+    const hash = link.getAttribute("href");
+    if (!hash || hash === "#") return;
+    e.preventDefault();
+    history.pushState(null, "", hash);
+    navigateTo(hash);
+  });
+
+  window.addEventListener("popstate", () => {
+    navigateTo(window.location.hash || "#accueil");
+  });
+
+  navigateTo(window.location.hash || "#accueil");
 }
 
 function main() {
   setYear();
   setupMobileMenu();
-  setupActiveNav();
+  setupPageRouter();
 }
 
 main();
-

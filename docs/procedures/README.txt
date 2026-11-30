@@ -1,0 +1,15 @@
+Procedures PDF — Portfolio Maxime MARTIN CIVET
+Dossier : /Users/winancher/Documents/portfolio/docs/procedures
+
+01_Procedure_Switch_Planet.pdf
+02_Procedure_pfSense_Console.pdf
+03_Procedure_Proxmox_Permissions.pdf
+04_Procedure_Artica_Proxy.pdf
+05_Procedure_GLPI_Ubuntu.pdf
+06_Procedure_Zabbix_Debian13.pdf
+07_Procedure_FOG_Debian13.pdf
+08_Procedure_XiVO.pdf
+09_Procedure_Kali_Proxmox.pdf
+10_Procedure_Microsoft_Exchange.pdf
+11_Synthese_CentreCall_RGPD.pdf
+12_Procedure_WiFi_UniFi.pdf

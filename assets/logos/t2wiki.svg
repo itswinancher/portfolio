@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="T2Wiki">
+  <rect width="500" height="500" fill="#F5EBDA"/>
+  <g stroke="#000" stroke-width="10" stroke-linejoin="round">
+    <polygon points="250,128 357,183 357,310 250,373 143,310 143,183" fill="none"/>
+    <circle cx="250" cy="128" r="21" fill="#F5EBDA"/>
+    <circle cx="357" cy="183" r="21" fill="#000"/>
+    <circle cx="357" cy="310" r="21" fill="#F5EBDA"/>
+    <circle cx="250" cy="373" r="21" fill="#000"/>
+    <circle cx="143" cy="310" r="21" fill="#F5EBDA"/>
+    <circle cx="143" cy="183" r="21" fill="#000"/>
+  </g>
+  <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M182 212v86c25-6 47-4 64 6 17-10 39-12 64-6v-86" stroke-width="5"/>
+    <path d="M190 204v86c22-5 41-2 56 8M302 204v86c-22-5-41-2-56 8M246 212v86" stroke-width="5"/>
+    <g stroke-width="4">
+      <path d="M200 222c15-3 29-1 38 4M200 236c15-3 29-1 38 4M200 250c15-3 29-1 38 4M200 264c15-3 29-1 38 4M200 278c15-3 29-1 38 4"/>
+      <path d="M292 222c-15-3-29-1-38 4M292 236c-15-3-29-1-38 4M292 250c-15-3-29-1-38 4M292 264c-15-3-29-1-38 4M292 278c-15-3-29-1-38 4"/>
+    </g>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 # Portfolio | Maxime Martin Civet
 
-Bienvenue sur le dépôt de mon portfolio professionnel. Ce projet statique, moderne et élégant met en lumière mes compétences techniques, mon parcours professionnel (notamment chez ORANGE en tant que technicien fibre & cuivre) ainsi que mes engagements associatifs.
+Bienvenue sur le dépôt de mon portfolio. Ce projet statique présente Winancher (Maxime MARTIN CIVET), fondateur et président de l'association TUTODECODE, et son écosystème logiciel.
 
 🌐 **[Voir le Portfolio en ligne](https://itswinancher.github.io/portfolio/)**
 
@@ -11,12 +11,12 @@ Ce portfolio a été conçu pour être rapide, accessible et esthétiquement ric
 Il met particulièrement en valeur ma mission en tant que **Fondateur et Architecte de l'association TUTODECODE** et du projet logiciel **[T2DECODE](https://github.com/TUTODECODE-FR/T2DECODE)**, une plateforme éducative (GPLv3) dédiée à l'apprentissage de la cybersécurité avec une approche stricte "Privacy by Design" (100% hors-ligne, assistant IA local).
 
 ### 📑 Sections principales
-- **Accueil :** Accès rapide aux différents profils, articles et liens associatifs.
-- **Présentation :** Profil métier, compétences de terrain (Fibre optique, Réseaux IP, Mobile & IoT).
-- **Entreprise & Tâches :** Contexte professionnel, enjeux des réseaux actuels et organisation d'une journée type.
-- **Projets :** Initiatives personnelles pour l'amélioration des procédures.
-- **Veille Techno :** Analyses sur la transition cuivre vers fibre, et l'arrêt programmé des réseaux 2G/3G.
-- **Association & Open Source :** Pont direct avec la mission éducative et open-source de TUTODECODE.
+- **Accueil :** Identité Winancher / Maxime MARTIN CIVET et association TUTODECODE.
+- **Présentation :** Fondateur & président, écosystème (T2DECODE, TDC Studio, T2C Phantom, T2Wiki).
+- **Projets :** Les logiciels de l'association.
+- **Liens :** Hub vers les profils, dépôts et annuaires officiels.
+- **Veille Techno :** Infrastructures de confiance et projets open source.
+- **Association & Open Source :** Mission Privacy by Design de TUTODECODE.
 
 ## 🛠 Technologies utilisées
 

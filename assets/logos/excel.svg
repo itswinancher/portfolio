@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Microsoft Excel">
+  <path d="M60 4H30a6 6 0 0 0-6 6v14h42V10a6 6 0 0 0-6-6z" fill="#21A366"/>
+  <path d="M24 24h42v24H24z" fill="#107C41"/>
+  <path d="M24 48h42v24H24z" fill="#185C37"/>
+  <path d="M24 72v14a6 6 0 0 0 6 6h30a6 6 0 0 0 6-6V72z" fill="#185C37"/>
+  <path d="M66 4h20a6 6 0 0 1 6 6v14H66z" fill="#33C481"/>
+  <path d="M66 24h26v24H66z" fill="#21A366"/>
+  <path d="M66 48h26v24H66z" fill="#107C41"/>
+  <path d="M66 72h26v14a6 6 0 0 1-6 6H66z" fill="#185C37"/>
+  <rect x="4" y="22" width="52" height="52" rx="6" fill="#107C41"/>
+  <path d="M16.5 34h8.6l5.4 9.6 5.6-9.6h8.2l-9.4 14 9.6 14h-8.6l-5.6-9.8-5.6 9.8h-8.4l9.6-14z" fill="#fff"/>
+</svg>
