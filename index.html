@@ -1544,8 +1544,8 @@ ul.chips li.chip::before { content: none; display: none; }
 @keyframes heroPulse { 0% { box-shadow: 0 0 0 0 rgba(45,212,191,0.55); } 70% { box-shadow: 0 0 0 9px rgba(45,212,191,0); } 100% { box-shadow: 0 0 0 0 rgba(45,212,191,0); } }
 .hero__photo { display: block; width: 132px; height: 132px; border-radius: 50%; object-fit: cover; margin: 0 0 1.4rem; border: 3px solid var(--accent); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
 @media (max-width: 600px) { .hero__photo { width: 104px; height: 104px; } }
-.hero__title { margin: 0; font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: -0.035em;
-  line-height: 0.95; font-size: clamp(2.4rem, 7vw, 5rem); color: #f5f7fa; }
+.hero__title { margin: 0; font-family: var(--font-body, inherit); font-weight: 700; text-transform: none; letter-spacing: -0.02em;
+  line-height: 1.1; font-size: clamp(2rem, 4.6vw, 3.4rem); color: #f5f7fa; }
 .hero__role { margin: 1.3rem 0 0; font-size: clamp(1rem, 1.6vw, 1.2rem); color: #e6eaee; }
 .hero__role strong { color: var(--accent); font-weight: 700; }
 .hero__role span { color: #5d6672; margin: 0 0.35rem; }
@@ -1559,6 +1559,13 @@ ul.chips li.chip::before { content: none; display: none; }
 .hero__partners { display: flex; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.4rem; }
 .hero__partners span { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: #6b7480; margin-right: 0.25rem; }
 .hero__partners img { border-radius: 9px; background: #fff; padding: 4px; box-shadow: 0 4px 14px rgba(0,0,0,0.35); }
+.facts { margin: 0; padding: 0.4rem 1.6rem; border-radius: 14px; background: #161a22; border: 1px solid rgba(255,255,255,0.08); }
+.facts div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1.05rem 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
+.facts div:last-child { border-bottom: 0; }
+.facts dt { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #7d8792; padding-top: 0.15rem; }
+.facts dd { margin: 0; color: #e6eaee; line-height: 1.5; }
+.facts small { color: #8d97a2; font-size: 0.85rem; }
+@media (max-width: 600px) { .facts { padding: 0.2rem 1.1rem; } .facts div { grid-template-columns: 1fr; gap: 0.2rem; } }
 .term { border-radius: 18px; background: rgba(17,20,27,0.88); border: 1px solid rgba(255,255,255,0.1);
   box-shadow: 0 30px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(232,93,4,0.08); overflow: hidden;
   font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.82rem; }
@@ -1759,24 +1766,17 @@ body.dlg-open { overflow: hidden; }
     <main>
       <!-- ACCUEIL -->
       <section id="accueil" class="page hero page-active">
-        <div class="hero__bg" aria-hidden="true">
-          <div class="hero__grid"></div>
-          <div class="hero__glow"></div>
-          <svg class="hero__cables" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
-            <path class="cable cable--1" d="M-50 620 C 200 580, 350 720, 520 680 S 820 520, 980 580 S 1200 660, 1300 620" />
-            <path class="cable cable--2" d="M-50 680 C 180 740, 320 600, 500 660 S 780 800, 960 720 S 1180 640, 1300 700" />
-          </svg>
-        </div>
-
         <div class="container hero__inner">
           <div class="hero__text">
             <img class="hero__photo reveal" src="assets/photo-maxime.jpg" alt="Photo de Maxime Martin Civet" width="132" height="132" />
-            <h1 class="hero__title reveal">Maxime<br />Martin Civet</h1>
-            <p class="hero__role reveal">Technicien réseaux chez <strong>Orange</strong> <span>·</span> Étudiant BTS SIO option SISR</p>
+            <h1 class="hero__title reveal">Maxime Martin Civet</h1>
+            <p class="hero__role reveal">Technicien d’intervention chez <strong>Orange</strong>, en BTS SIO option SISR</p>
             <p class="hero__lead reveal">
-              Fibre, cuivre et IP sur le terrain ; Active Directory, pfSense,
-              supervision et téléphonie IP en lab. Fondateur de l’association
-              <strong>TUTODECODE</strong>.
+              Je suis en alternance chez Orange, où j’interviens sur les lignes
+              fibre et cuivre des clients. En formation, je monte mes propres
+              maquettes (Active Directory, pfSense, supervision, téléphonie IP)
+              et je rédige les procédures que je partage avec
+              <strong>TUTODECODE</strong>, l’association que j’ai créée.
             </p>
             <div class="hero__actions reveal">
               <a class="btn btn--primary" href="#projet-ecole"><i data-lucide="book-open" class="btn__icon"></i>Mes procédures</a>
@@ -1790,20 +1790,12 @@ body.dlg-open { overflow: hidden; }
             </div>
           </div>
 
-          <div class="term reveal" aria-label="Résumé de mon laboratoire de TP">
-            <div class="term__bar"><span></span><span></span><span></span><em>maxime@plot1 — ngrange.local</em></div>
-            <div class="term__body">
-              <p class="term__cmd"><b>$</b> whoami</p>
-              <p class="term__out">Maxime Martin Civet — BTS SIO SISR · Orange</p>
-              <p class="term__cmd"><b>$</b> cat parcours.txt</p>
-              <div class="term__row term__row--kv"><span class="term__ok">●</span><span class="term__host">Formation</span><span class="term__role">BTS SIO SISR · M2S Formation</span></div>
-              <div class="term__row term__row--kv"><span class="term__ok">●</span><span class="term__host">Alternance</span><span class="term__role">Orange · Berre Camargue</span></div>
-              <div class="term__row term__row--kv"><span class="term__ok">●</span><span class="term__host">Association</span><span class="term__role">TUTODECODE · fondateur</span></div>
-              <p class="term__cmd"><b>$</b> skills --top</p>
-              <p class="term__out">Réseau · Systèmes · Cybersécurité · Fibre optique</p>
-              <p class="term__cmd"><b>$</b> <span class="term__cursor"></span></p>
-            </div>
-          </div>
+          <dl class="facts reveal" aria-label="En bref">
+            <div><dt>Formation</dt><dd>BTS SIO SISR, M2S Formation<br /><small>2025 à 2027</small></dd></div>
+            <div><dt>Alternance</dt><dd>Orange, équipe Berre Camargue<br /><small>Technicien d’intervention client</small></dd></div>
+            <div><dt>Association</dt><dd>TUTODECODE<br /><small>Fondateur</small></dd></div>
+            <div><dt>Domaines</dt><dd>Réseau, systèmes, cybersécurité, fibre optique</dd></div>
+          </dl>
         </div>
 
         <div class="hero__marquee" aria-label="Technologies utilisées">
