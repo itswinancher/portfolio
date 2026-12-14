@@ -1681,8 +1681,8 @@ body.dlg-open { overflow: hidden; }
               <span class="nav__chevron" aria-hidden="true"></span>
             </button>
             <div class="nav__menu" role="menu">
-              <a class="nav__menu-link" role="menuitem" href="#veilles">QKD</a>
-              <a class="nav__menu-link" role="menuitem" href="#veilles">SRv6</a>
+              <a class="nav__menu-link" role="menuitem" href="#veilles">Veille technologique</a>
+              <a class="nav__menu-link" role="menuitem" href="#veille-juridique">Veille juridique</a>
             </div>
           </div>
         </nav>
@@ -1705,8 +1705,8 @@ body.dlg-open { overflow: hidden; }
           <a class="mobile-menu__link mobile-menu__link--sub" href="#projet-tutodecode">TUTODECODE</a>
           <a class="mobile-menu__link" href="#tcs">TCS</a>
           <p class="mobile-menu__label">Veilles</p>
-          <a class="mobile-menu__link mobile-menu__link--sub" href="#veilles">QKD</a>
-          <a class="mobile-menu__link mobile-menu__link--sub" href="#veilles">SRv6</a>
+          <a class="mobile-menu__link mobile-menu__link--sub" href="#veilles">Veille technologique</a>
+          <a class="mobile-menu__link mobile-menu__link--sub" href="#veille-juridique">Veille juridique</a>
         </div>
       </div>
     </header>
@@ -1944,7 +1944,7 @@ body.dlg-open { overflow: hidden; }
             </article>
           </div>
 
-          <p class="reveal">Mon laboratoire de TP (Plot 1, 12 machines sur Proxmox) et ses accès sont détaillés dans <a href="#projet-ecole">Projets › École</a>.</p>
+          <p class="reveal">Mon laboratoire de TP (Plot 1 : 10 machines virtuelles sur Proxmox, un poste client et le pare-feu pfSense) et ses accès sont détaillés dans <a href="#projet-ecole">Projets › École</a>.</p>
 
           <h3 class="section-subtitle reveal">Parcours scolaire</h3>
           <div class="timeline">
@@ -2009,7 +2009,6 @@ body.dlg-open { overflow: hidden; }
               <li>Équipe : Berre Camargue</li>
               <li>Domaines : fibre, cuivre, IP</li>
               <li>Activité : déploiement &amp; Cisco</li>
-              <li>~124 100 employés</li>
             </ul>
           </div>
 
@@ -2177,10 +2176,10 @@ body.dlg-open { overflow: hidden; }
       <section id="tcs" class="page">
         <div class="container page__inner">
           <header class="page__header">
-            <p class="eyebrow">Épreuves E5 / E6 · BTS SIO SISR · Session 2027</p>
-            <h2 class="page__title">TCS &amp; épreuves</h2>
+            <p class="eyebrow">Épreuve E5 · BTS SIO SISR · Session 2027</p>
+            <h2 class="page__title">TCS</h2>
             <p class="page__intro">
-              Mon tableau de synthèse des réalisations professionnelles (épreuve E5) et les fiches descriptives de mes deux réalisations pour l'épreuve E6 — Administration des systèmes et des réseaux.
+              Mon tableau de synthèse des réalisations professionnelles pour l’épreuve E5, réalisées en formation et chez Orange.
             </p>
           </header>
 
@@ -2193,37 +2192,8 @@ body.dlg-open { overflow: hidden; }
               <strong>Tableau de synthèse</strong>
               <span>Réalisations en formation et chez Orange</span>
             </a>
-            <a class="pdf-card" href="https://itswinancher.github.io/portfolio/docs/epreuves/E6_Fiches_realisations.pdf" target="_blank" rel="noopener">
-              <div class="pdf-card__head">
-                <span class="badge badge--alt">Épreuve E6</span>
-                <span class="pdf-card__mono">E6</span>
-              </div>
-              <strong>Fiches de réalisation</strong>
-              <span>Réseau sécurisé · Supervision &amp; parc</span>
-            </a>
           </div>
 
-          <h3 class="section-subtitle reveal">Réalisations présentées en E6</h3>
-          <div class="veille-grid">
-            <article class="veille reveal">
-              <div class="icon-tile"><i data-lucide="shield"></i></div>
-              <h3>1 · Infrastructure réseau sécurisée</h3>
-              <ul>
-                <li>VLAN 21 sur switch PLANET, trunk vers l'hyperviseur</li>
-                <li>Pare-feu pfSense : passerelle et DHCP du LAN</li>
-                <li>Proxy Artica avec inspection HTTPS, imposé par GPO</li>
-              </ul>
-            </article>
-            <article class="veille reveal">
-              <div class="icon-tile"><i data-lucide="activity"></i></div>
-              <h3>2 · Supervision &amp; gestion de parc</h3>
-              <ul>
-                <li>Zabbix 7.0 LTS sur Debian 13, alertes et tableau de bord</li>
-                <li>GLPI 11 sur Ubuntu Server : inventaire et tickets</li>
-                <li>Bases MariaDB dédiées, principe de moindre privilège</li>
-              </ul>
-            </article>
-          </div>
         </div>
       </section>
 
@@ -2378,7 +2348,7 @@ body.dlg-open { overflow: hidden; }
                 <tr><td><span class="machine"><img src="assets/logos/fog.png" alt="" loading="lazy"><strong>SRV-FOG</strong></span></td><td>Déploiement d’images (FOG)</td><td><code>192.168.21.8</code><br><small class="lab-url">http://192.168.21.8/fog/management/</small></td><td><code>fog (web) · sio2 (SSH)</code></td><td><code>Azerty13.</code></td></tr>
                 <tr><td><span class="machine"><img src="https://cdn.simpleicons.org/kalilinux" alt="" loading="lazy"><strong>VM-KALI</strong></span></td><td>Audit en lab (Kali Linux)</td><td><code>192.168.21.9</code></td><td><code>sio</code></td><td><code>Azerty13.</code></td></tr>
                 <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>PC-CLIENT</strong></span></td><td>Poste client Windows</td><td><code>192.168.21.10</code></td><td><code>sio2</code></td><td><code>Azerty13.</code></td></tr>
-                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>SRV-HYPERV</strong></span></td><td>Hyper-V (virtualisation imbriquée)</td><td><code>192.168.21.21</code></td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
+                <tr><td><span class="machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.2 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.5z"/></svg><strong>SRV-HYPERV</strong></span></td><td>Hyper-V en DMZ (VLAN 50, virtualisation imbriquée)</td><td><code>192.168.51.3</code></td><td><code>NGRANGE\administrateur</code></td><td><code>Azerty13.</code></td></tr>
                 <tr><td><span class="machine"><img src="https://cdn.simpleicons.org/pfsense" alt="" loading="lazy"><strong>pfSense</strong></span></td><td>Pare-feu, passerelle du LAN</td><td><code>192.168.21.254</code><br><small class="lab-url">https://192.168.21.254</small></td><td><code>admin</code></td><td><code>pfsense (par défaut)</code></td></tr>
                 <tr><td><span class="machine"><img src="assets/logos/proxmox.png" alt="" loading="lazy"><strong>Proxmox VE</strong></span></td><td>Hyperviseur</td><td><code>100.101.0.13</code><br><small class="lab-url">https://100.101.0.13:8006</small></td><td><code>root@pam · SIO1@pve / SIO2@pve</code></td><td><code>fourni par l'école</code></td></tr>
                 <tr><td><span class="machine"><img src="assets/logos/planet.png" alt="" loading="lazy" onerror="this.remove()"><strong>Switch PLANET</strong></span></td><td>Switch du VLAN 21</td><td><code>192.168.0.100</code><br><small class="lab-url">adresse d'usine, puis IP d'administration</small></td><td><code>admin</code></td><td><code>admin (usine, à changer)</code></td></tr>
@@ -2691,7 +2661,7 @@ npm run dev</code></pre>
         <div class="container page__inner">
           <header class="page__header">
             <p class="eyebrow">Surveillance technologique</p>
-            <h2 class="page__title">Veilles</h2>
+            <h2 class="page__title">Veille technologique</h2>
             <p class="page__intro">
               Comment sécuriser et piloter les données qui circulent sur la fibre,
               alors que l’ordinateur quantique menace le chiffrement actuel ?
@@ -2840,6 +2810,82 @@ npm run dev</code></pre>
           </ul>
         </div>
       </section>
+
+      <!-- VEILLE JURIDIQUE -->
+      <section id="veille-juridique" class="page">
+        <div class="container page__inner">
+          <header class="page__header">
+            <p class="eyebrow">Surveillance réglementaire</p>
+            <h2 class="page__title">Veille juridique</h2>
+            <p class="page__intro">
+              Quelles obligations légales encadrent la sécurité des réseaux et des données
+              que je manipule chaque jour chez un opérateur télécom ?
+            </p>
+          </header>
+
+          <div class="vt-intro reveal">
+            <div class="vt-intro__q"><i data-lucide="scale"></i><p><strong>Problématique</strong>Un opérateur comme Orange gère des infrastructures critiques et les données de millions de clients. Deux textes européens fixent ses obligations : <em>sécuriser le réseau</em> et <em>protéger les données personnelles</em>.</p></div>
+            <ol class="vt-plan">
+              <li><span>01</span>Directive NIS2</li>
+              <li><span>02</span>RGPD</li>
+            </ol>
+          </div>
+
+          <article class="vt reveal">
+            <header class="vt__head">
+              <span class="vt__num">01</span>
+              <div class="icon-tile"><i data-lucide="shield-alert"></i></div>
+              <div><h3>Directive NIS2</h3><p class="vt__one">Le cadre européen de cybersécurité pour les secteurs essentiels, dont les télécoms.</p></div>
+            </header>
+            <div class="vt__body">
+              <div class="vt__diagram"><svg class="diagram" viewBox="0 0 640 200" role="img" aria-label="Délais de notification NIS2 : alerte sous 24 heures, notification sous 72 heures, rapport final sous un mois">
+  <rect class="dg-bad" x="10" y="70" width="130" height="60" rx="12"/><text class="dg-t dg-t--bad" x="75" y="98">Incident</text><text class="dg-s dg-s--bad" x="75" y="117">important</text>
+  <line class="dg-path" x1="140" y1="100" x2="180" y2="100"/>
+  <rect class="dg-node" x="180" y="70" width="130" height="60" rx="12"/><text class="dg-t" x="245" y="98">24 h</text><text class="dg-s" x="245" y="117">alerte précoce</text>
+  <line class="dg-path" x1="310" y1="100" x2="340" y2="100"/>
+  <rect class="dg-node" x="340" y="70" width="130" height="60" rx="12"/><text class="dg-t" x="405" y="98">72 h</text><text class="dg-s" x="405" y="117">notification</text>
+  <line class="dg-path" x1="470" y1="100" x2="500" y2="100"/>
+  <rect class="dg-node" x="500" y="70" width="130" height="60" rx="12"/><text class="dg-t" x="565" y="98">1 mois</text><text class="dg-s" x="565" y="117">rapport final</text>
+  <text class="dg-s" x="320" y="45">déclaration à l’autorité nationale (ANSSI en France)</text>
+</svg></div>
+              <div>
+                <h4>Ce que dit le texte</h4>
+                <p>La directive (UE) 2022/2555, dite NIS2, remplace NIS1 et élargit fortement son champ : elle concerne des milliers d’organisations réparties dans 18 secteurs, classées en <strong>entités essentielles</strong> ou <strong>entités importantes</strong>. Les fournisseurs de réseaux et de services de communications électroniques en font partie. En France, l’ANSSI est l’autorité chargée de sa mise en œuvre.</p>
+                <h4>Obligations principales</h4>
+                <ul class="chips"><li class="chip"><i data-lucide="list-checks" style="color:var(--accent)"></i>Gestion des risques</li><li class="chip"><i data-lucide="bell-ring" style="color:var(--accent)"></i>Notification des incidents</li><li class="chip"><i data-lucide="user-check" style="color:var(--accent)"></i>Responsabilité des dirigeants</li><li class="chip"><i data-lucide="link" style="color:var(--accent)"></i>Sécurité de la chaîne d’approvisionnement</li></ul>
+              </div>
+            </div>
+            <div class="vt__cols"><div><h4>Ce que ça change</h4><ul class="vt__list"><li><i data-lucide="circle-check" style="color:#0f9d74"></i><span>Mesures de sécurité obligatoires et contrôlées</span></li><li><i data-lucide="circle-check" style="color:#0f9d74"></i><span>Délais de déclaration des incidents encadrés</span></li><li><i data-lucide="circle-check" style="color:#0f9d74"></i><span>Même niveau d’exigence dans toute l’Union européenne</span></li></ul></div><div><h4>Sanctions</h4><ul class="vt__list"><li><i data-lucide="circle-alert" style="color:#d9480f"></i><span>Entités essentielles : jusqu’à 10 M€ ou 2 % du chiffre d’affaires mondial</span></li><li><i data-lucide="circle-alert" style="color:#d9480f"></i><span>Entités importantes : jusqu’à 7 M€ ou 1,4 % du chiffre d’affaires mondial</span></li><li><i data-lucide="circle-alert" style="color:#d9480f"></i><span>Responsabilité personnelle possible des dirigeants</span></li></ul></div></div>
+            <div class="vt__me"><i data-lucide="hard-hat"></i><p><strong>Pour moi, technicien :</strong> sur le terrain, NIS2 se traduit par des règles concrètes : accès aux équipements contrôlé, configurations des routeurs, switchs et pare-feu clients sécurisées, et remontée rapide de tout incident constaté pour que l’entreprise respecte ses délais de déclaration.</p></div>
+          </article>
+
+          <article class="vt reveal">
+            <header class="vt__head">
+              <span class="vt__num">02</span>
+              <div class="icon-tile"><i data-lucide="lock-keyhole"></i></div>
+              <div><h3>RGPD</h3><p class="vt__one">Le règlement européen qui protège les données personnelles des clients.</p></div>
+            </header>
+            <div class="vt__body">
+              <div class="vt__diagram"><svg class="diagram" viewBox="0 0 640 200" role="img" aria-label="Principes du RGPD : licéité, minimisation, conservation limitée, sécurité">
+  <rect class="dg-node" x="10" y="30" width="145" height="60" rx="12"/><text class="dg-t" x="82" y="58">Licéité</text><text class="dg-s" x="82" y="77">base légale</text>
+  <rect class="dg-node" x="168" y="30" width="145" height="60" rx="12"/><text class="dg-t" x="240" y="58">Minimisation</text><text class="dg-s" x="240" y="77">données utiles</text>
+  <rect class="dg-node" x="326" y="30" width="145" height="60" rx="12"/><text class="dg-t" x="398" y="58">Conservation</text><text class="dg-s" x="398" y="77">durée limitée</text>
+  <rect class="dg-node" x="484" y="30" width="145" height="60" rx="12"/><text class="dg-t" x="556" y="58">Sécurité</text><text class="dg-s" x="556" y="77">article 32</text>
+  <rect class="dg-bad" x="200" y="125" width="240" height="60" rx="12"/><text class="dg-t dg-t--bad" x="320" y="153">Violation de données</text><text class="dg-s dg-s--bad" x="320" y="172">CNIL informée sous 72 h</text>
+</svg></div>
+              <div>
+                <h4>Ce que dit le texte</h4>
+                <p>Le règlement (UE) 2016/679, applicable depuis le 25 mai 2018, encadre tout traitement de données personnelles. Il impose une base légale pour chaque traitement, la collecte des seules données nécessaires, une durée de conservation limitée et des mesures de sécurité adaptées. Toute violation de données doit être notifiée à la CNIL dans les 72 heures.</p>
+                <h4>Droits des personnes</h4>
+                <ul class="chips"><li class="chip"><i data-lucide="eye" style="color:var(--accent)"></i>Accès</li><li class="chip"><i data-lucide="pencil" style="color:var(--accent)"></i>Rectification</li><li class="chip"><i data-lucide="trash-2" style="color:var(--accent)"></i>Effacement</li><li class="chip"><i data-lucide="arrow-right-left" style="color:var(--accent)"></i>Portabilité</li><li class="chip"><i data-lucide="hand" style="color:var(--accent)"></i>Opposition</li></ul>
+              </div>
+            </div>
+            <div class="vt__cols"><div><h4>Obligations de l’entreprise</h4><ul class="vt__list"><li><i data-lucide="circle-check" style="color:#0f9d74"></i><span>Tenir un registre des traitements</span></li><li><i data-lucide="circle-check" style="color:#0f9d74"></i><span>Désigner un délégué à la protection des données (DPO)</span></li><li><i data-lucide="circle-check" style="color:#0f9d74"></i><span>Protéger les données dès la conception (privacy by design)</span></li></ul></div><div><h4>Sanctions</h4><ul class="vt__list"><li><i data-lucide="circle-alert" style="color:#d9480f"></i><span>Jusqu’à 20 M€ ou 4 % du chiffre d’affaires mondial</span></li><li><i data-lucide="circle-alert" style="color:#d9480f"></i><span>Contrôles et mises en demeure de la CNIL</span></li><li><i data-lucide="circle-alert" style="color:#d9480f"></i><span>Atteinte à l’image et à la confiance des clients</span></li></ul></div></div>
+            <div class="vt__me"><i data-lucide="hard-hat"></i><p><strong>Pour moi, technicien :</strong> chez le client, j’ai accès à son installation et à ses équipements. Je ne conserve que les informations nécessaires à l’intervention et, dans mes comptes-rendus de tournée, les photos portent sur les équipements, pas sur les personnes. J’ai aussi travaillé le sujet en formation avec la synthèse RGPD du cas CentreCall.</p></div>
+          </article>
+        </div>
+      </section>
+
 
     </main>
 
