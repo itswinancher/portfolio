@@ -1576,6 +1576,19 @@ ul.chips li.chip::before { content: none; display: none; }
 .hero__partners { display: flex; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.4rem; }
 .hero__partners span { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: #6b7480; margin-right: 0.25rem; }
 .hero__partners img { border-radius: 9px; background: #fff; padding: 4px; box-shadow: 0 4px 14px rgba(0,0,0,0.35); }
+.tcs-block { margin-top: 2.6rem; }
+.tcs-block h3 { margin: 0 0 1rem; font-size: 1.15rem; }
+.tcs-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; font-size: 0.92rem; }
+.tcs-table th { text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding: 0.8rem 1rem; border-bottom: 1px solid var(--border); }
+.tcs-table td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.tcs-table tr:last-child td { border-bottom: 0; }
+.tcs-date { white-space: nowrap; color: var(--muted); }
+.tcs-docs a { display: inline-block; margin: 0 0.4rem 0.2rem 0; padding: 0.15rem 0.55rem; border-radius: 6px; background: rgba(234,88,12,0.1); color: var(--accent); font-weight: 600; font-size: 0.82rem; }
+.tcs-note { color: var(--muted); margin: 0 0 1rem; }
+.tcs-pro { margin: 0 0 1.4rem; padding: 0; list-style: none; display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.tcs-pro li { padding: 0.85rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; }
+.tcs-more { color: var(--ink); border-color: var(--border); }
+@media (max-width: 700px) { .tcs-table thead { display: none; } .tcs-table tr { display: block; padding: 0.7rem 1rem; border-bottom: 1px solid var(--border); } .tcs-table td { display: block; padding: 0.15rem 0; border: 0; } }
 .facts { margin: 0; padding: 0.4rem 1.6rem; border-radius: 14px; background: #161a22; border: 1px solid rgba(255,255,255,0.08); }
 .facts div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1.05rem 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
 .facts div:last-child { border-bottom: 0; }
@@ -2247,6 +2260,38 @@ body.dlg-open { overflow: hidden; }
               <strong>Tableau de synthèse</strong>
               <span>Réalisations en formation et chez Orange</span>
             </a>
+          </div>
+
+          <div class="tcs-block reveal">
+            <h3>Réalisations en formation</h3>
+            <table class="tcs-table">
+              <thead><tr><th>Réalisation</th><th>Période</th><th>Documents</th></tr></thead>
+              <tbody>
+                <tr><td>Réseau : switch Planet (VLAN) et Wi-Fi UniFi</td><td class="tcs-date">15/09/25 au 26/09/25</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/01_Procedure_Switch_Planet.pdf" target="_blank" rel="noopener">Switch</a> <a href="https://itswinancher.github.io/portfolio/docs/procedures/12_Procedure_WiFi_UniFi.pdf" target="_blank" rel="noopener">Wi-Fi</a></td></tr>
+                <tr><td>Sécurité périmétrique : pfSense et proxy Artica</td><td class="tcs-date">29/09/25 au 17/10/25</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/02_Procedure_pfSense_Console.pdf" target="_blank" rel="noopener">pfSense</a> <a href="https://itswinancher.github.io/portfolio/docs/procedures/04_Procedure_Artica_Proxy.pdf" target="_blank" rel="noopener">Artica</a></td></tr>
+                <tr><td>Virtualisation Proxmox VE : droits et VM Kali</td><td class="tcs-date">03/11/25 au 14/11/25</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/03_Procedure_Proxmox_Permissions.pdf" target="_blank" rel="noopener">Droits</a> <a href="https://itswinancher.github.io/portfolio/docs/procedures/09_Procedure_Kali_Proxmox.pdf" target="_blank" rel="noopener">Kali</a></td></tr>
+                <tr><td>Gestion de parc et assistance : GLPI</td><td class="tcs-date">17/11/25 au 28/11/25</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/05_Procedure_GLPI_Ubuntu.pdf" target="_blank" rel="noopener">GLPI</a></td></tr>
+                <tr><td>Supervision : Zabbix sur Debian 13</td><td class="tcs-date">01/12/25 au 12/12/25</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/06_Procedure_Zabbix_Debian13.pdf" target="_blank" rel="noopener">Zabbix</a></td></tr>
+                <tr><td>Déploiement de postes : FOG sur Debian 13</td><td class="tcs-date">05/01/26 au 16/01/26</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/07_Procedure_FOG_Debian13.pdf" target="_blank" rel="noopener">FOG</a></td></tr>
+                <tr><td>Téléphonie IP : XiVO</td><td class="tcs-date">19/01/26 au 06/02/26</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/08_Procedure_XiVO.pdf" target="_blank" rel="noopener">XiVO</a></td></tr>
+                <tr><td>Messagerie : Exchange Server 2019</td><td class="tcs-date">02/03/26 au 20/03/26</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/10_Procedure_Microsoft_Exchange.pdf" target="_blank" rel="noopener">Exchange</a></td></tr>
+                <tr><td>Cybersécurité : synthèse RGPD CentreCall</td><td class="tcs-date">23/03/26 au 03/04/26</td><td class="tcs-docs"><a href="https://itswinancher.github.io/portfolio/docs/procedures/11_Synthese_CentreCall_RGPD.pdf" target="_blank" rel="noopener">Synthèse</a></td></tr>
+                <tr><td>Portfolio en ligne : winancher.dev</td><td class="tcs-date">06/10/25 au 23/11/26</td><td class="tcs-docs"><a href="#accueil">Site</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="tcs-block reveal">
+            <h3>Réalisations chez Orange</h3>
+            <p class="tcs-note">Équipe Berre Camargue. Première année du 15/09/25 au 30/06/26 (outil Excel à partir du 02/03/26), seconde année du 01/09/26 au 23/11/26.</p>
+            <ul class="tcs-pro">
+              <li>Outil Excel/VBA de comptes-rendus de tournée PM</li>
+              <li>Configuration de routeurs Cisco</li>
+              <li>Configuration de pare-feu pfSense</li>
+              <li>Configuration de switchs Cisco</li>
+              <li>Téléphonie IP Connect Pro (VoIP)</li>
+            </ul>
+            <a class="btn hero__ghost tcs-more" href="#projet-entreprise">Voir le détail des projets en entreprise</a>
           </div>
 
         </div>
