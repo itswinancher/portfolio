@@ -15,6 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
+    <meta property="og:image" content="https://winancher.dev/assets/photo-maxime.jpg" />
     <link rel="icon" type="image/png" href="assets/logo-tdc.png" />
     <style>
 :root {
@@ -1531,6 +1532,8 @@ ul.chips li.chip::before { content: none; display: none; }
   font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; color: #cfd5dc; }
 .hero__dot { width: 8px; height: 8px; border-radius: 50%; background: #2dd4bf; animation: heroPulse 2s infinite; }
 @keyframes heroPulse { 0% { box-shadow: 0 0 0 0 rgba(45,212,191,0.55); } 70% { box-shadow: 0 0 0 9px rgba(45,212,191,0); } 100% { box-shadow: 0 0 0 0 rgba(45,212,191,0); } }
+.hero__photo { display: block; width: 132px; height: 132px; border-radius: 50%; object-fit: cover; margin: 0 0 1.4rem; border: 3px solid var(--accent); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+@media (max-width: 600px) { .hero__photo { width: 104px; height: 104px; } }
 .hero__title { margin: 0; font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: -0.035em;
   line-height: 0.95; font-size: clamp(2.4rem, 7vw, 5rem); color: #f5f7fa; }
 .hero__role { margin: 1.3rem 0 0; font-size: clamp(1rem, 1.6vw, 1.2rem); color: #e6eaee; }
@@ -1757,6 +1760,7 @@ body.dlg-open { overflow: hidden; }
 
         <div class="container hero__inner">
           <div class="hero__text">
+            <img class="hero__photo reveal" src="assets/photo-maxime.jpg" alt="Photo de Maxime Martin Civet" width="132" height="132" />
             <h1 class="hero__title reveal">Maxime<br />Martin Civet</h1>
             <p class="hero__role reveal">Technicien réseaux chez <strong>Orange</strong> <span>·</span> Étudiant BTS SIO option SISR</p>
             <p class="hero__lead reveal">
