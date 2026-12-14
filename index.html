@@ -167,6 +167,16 @@ a {
   }
 }
 
+@media (min-width: 980px) and (max-width: 1099px) {
+  .brand { flex-shrink: 0; }
+  .brand__text {
+    max-width: none;
+    font-size: 0.72rem;
+    flex-shrink: 0;
+    letter-spacing: 0;
+  }
+}
+
 @media (max-width: 979px) {
   .brand__text {
     max-width: calc(100vw - 130px);
