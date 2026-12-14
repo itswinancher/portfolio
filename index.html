@@ -149,6 +149,8 @@ a {
   background: #f5ebda;
 }
 
+.brand__logo--photo { border-radius: 50%; object-fit: cover; background: none; border: 2px solid var(--accent); }
+
 .brand__text {
   font-size: clamp(0.72rem, 1.6vw, 0.95rem);
   line-height: 1.15;
@@ -1696,7 +1698,7 @@ body.dlg-open { overflow: hidden; }
     <header class="header" data-header>
       <div class="container header__inner">
         <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
-          <img class="brand__logo" src="assets/logo-tdc.png" alt="" width="40" height="40" />
+          <img class="brand__logo brand__logo--photo" src="assets/photo-maxime.jpg" alt="" width="40" height="40" />
           <span class="brand__text">Maxime Martin Civet</span>
         </a>
 
