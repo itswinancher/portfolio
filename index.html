@@ -305,6 +305,34 @@ a {
   display: block;
 }
 
+/* Titres longs des veilles : pas de débordement sur mobile */
+@media (max-width: 600px) {
+  #veilles .page__title,
+  #veille-juridique .page__title {
+    font-size: clamp(1.6rem, 7.6vw, 3rem);
+  }
+}
+
+/* Menu burger ouvert : plein écran, la page derrière est masquée et ne défile plus */
+body.menu-open {
+  overflow: hidden;
+}
+body.menu-open main,
+body.menu-open footer {
+  visibility: hidden;
+}
+@media (max-width: 979px) {
+  .mobile-menu[data-open="true"] {
+    height: calc(100dvh - 64px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  body.menu-open .header {
+    background: var(--surface);
+    backdrop-filter: none;
+  }
+}
+
 .mobile-menu__inner {
   display: grid;
   gap: 0.25rem;
@@ -2909,11 +2937,13 @@ function setupMobileMenu() {
   const close = () => {
     mobileMenu.setAttribute("data-open", "false");
     menuToggle.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("menu-open");
   };
 
   const open = () => {
     mobileMenu.setAttribute("data-open", "true");
     menuToggle.setAttribute("aria-expanded", "true");
+    document.body.classList.add("menu-open");
   };
 
   menuToggle.addEventListener("click", () => {
@@ -3040,6 +3070,7 @@ function setupPageRouter() {
     const menuToggle = document.querySelector("[data-menu-toggle]");
     if (mobileMenu) mobileMenu.setAttribute("data-open", "false");
     if (menuToggle) menuToggle.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("menu-open");
     dropdowns.forEach((dropdown) => {
       dropdown.setAttribute("data-open", "false");
       const toggle = dropdown.querySelector("[data-dropdown-toggle]");
